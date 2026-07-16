@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
+
+body {
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background-color: darkslateblue;
+}
+
+h3 {
+    color: white;
+}
+
+.score {
+    width: 100px;
+    height: 100px;
+    font-family: 'Bitcount Single';
+    background-color: black;
+    color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+}
+
+.score-btns {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.score-btns button {
+    background-color: darkslateblue;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    padding: 5px;
+    font-family: 'Bitcount Single';
+}
